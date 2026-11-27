@@ -19,10 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
--------------------------------------------------------------------------------
-This MIT license covers the application code only (gui/, tools/, serve.mjs,
-start-gui.bat). The brick model files Klemmbaustein.scad and Klemmbaustein.json
-are an adaptation of a Creative Commons work and are licensed under
-CC BY-NC 4.0 (non-commercial). See LICENSE-MODEL and README.md.
-Third-party components are listed in THIRD_PARTY_NOTICES.md.

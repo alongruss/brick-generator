@@ -5,7 +5,9 @@ A browser GUI runs OpenSCAD locally through WebAssembly: change parameters, see 
 
 ## Quick start
 
-**Easiest:** download `brick-generator.html` from the [Releases](https://github.com/alongruss/brick-generator/releases) page and open it in Chrome, Edge or Firefox.
+**Try it online:** https://alongruss.github.io/brick-generator/
+
+**Offline:** download `brick-generator.html` from the [Releases](https://github.com/alongruss/brick-generator/releases) page and open it in Chrome, Edge or Firefox.
 It is one self-contained file (about 8 MB): no install, no server, works offline.
 
 **From source:**

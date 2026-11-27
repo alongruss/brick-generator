@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Brick Generator</title>
+  <link rel="stylesheet" href="style.css">
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "../node_modules/three/build/three.module.js",
+        "three/addons/": "../node_modules/three/examples/jsm/"
+      }
+    }
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="logo" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+      <h1>Brick Generator</h1>
+    </div>
+    <div class="actions">
+      <label class="preset">
+        <span>Preset</span>
+        <select id="preset"><option value="">— choose —</option></select>
+      </label>
+      <button id="btn-about" class="ghost" type="button">About</button>
+      <button id="btn-reset" class="ghost" type="button">Reset</button>
+      <button id="btn-scad" class="ghost" type="button">Download .scad</button>
+      <button id="btn-stl" class="primary" type="button" disabled>Download STL</button>
+    </div>
+  </header>
+
+  <main class="layout">
+    <aside class="panel" id="panel" aria-label="Parameters"></aside>
+
+    <section class="viewer">
+      <div id="canvas-wrap"></div>
+      <div class="hud">
+        <div id="dims" class="chip"></div>
+        <div class="hud-tools">
+          <label class="chip color" title="Preview color">
+            <input type="color" id="color" value="#d42a1e">
+          </label>
+          <div class="chip views" role="group" aria-label="View angle">
+            <button type="button" data-view="iso" title="Isometric view">⤢</button>
+            <button type="button" data-view="front">Front</button>
+            <button type="button" data-view="back">Back</button>
+            <button type="button" data-view="left">Left</button>
+            <button type="button" data-view="right">Right</button>
+            <button type="button" data-view="bottom">Bottom</button>
+          </div>
+        </div>
+      </div>
+      <div id="busy" class="busy" hidden><span class="spinner"></span><span id="busy-text">Rendering…</span></div>
+      <footer class="status">
+        <span id="status">Loading OpenSCAD…</span>
+        <details id="log-wrap"><summary>Log</summary><pre id="log"></pre></details>
+      </footer>
+    </section>
+  </main>
+
+  <dialog id="about" class="about">
+    <h2>Brick Generator</h2>
+    <p>Generate interlocking, LEGO&#8209;compatible bricks with numbers or text cut into (or raised from) any side, preview them in 3D and download an STL. Everything runs locally in your browser.</p>
+    <p><a href="https://github.com/alongruss/brick-generator" target="_blank" rel="noopener">github.com/alongruss/brick-generator</a></p>
+    <h3>Brick model</h3>
+    <p>Based on <a href="https://www.printables.com/model/594467-customizable-interlocking-brick-lego-like-openscad" target="_blank" rel="noopener">“Customizable interlocking brick (lego-like) – OpenSCAD”</a> by its original author on Printables, licensed <a href="https://creativecommons.org/licenses/by-nc/4.0/" target="_blank" rel="noopener">CC BY-NC 4.0</a>. Modified by Alon Gruss (side text on all four walls, cut-in/raised modes, depth control, auto-fit, Hebrew support). The modified model is also CC BY-NC 4.0: <strong>non-commercial use only</strong>.</p>
+    <h3>Software</h3>
+    <ul>
+      <li>App code: MIT License</li>
+      <li><a href="https://openscad.org" target="_blank" rel="noopener">OpenSCAD</a> (WebAssembly build <a href="https://github.com/openscad/openscad-wasm" target="_blank" rel="noopener">openscad-wasm</a>): GPL-2.0</li>
+      <li><a href="https://threejs.org" target="_blank" rel="noopener">three.js</a>: MIT License</li>
+      <li><a href="https://dejavu-fonts.github.io" target="_blank" rel="noopener">DejaVu fonts</a>: Bitstream Vera / public-domain changes</li>
+    </ul>
+    <p>LEGO® is a trademark of the LEGO Group, which does not sponsor or endorse this project.</p>
+    <form method="dialog"><button class="primary">Close</button></form>
+  </dialog>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>

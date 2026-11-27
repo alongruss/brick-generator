@@ -1,0 +1,25 @@
+{
+  "name": "brick-generator",
+  "version": "1.0.0",
+  "description": "Customizable interlocking brick generator (OpenSCAD) with a browser GUI: numbers/text cut into or raised from any side, 3D preview, STL export.",
+  "scripts": {
+    "build": "node tools/build-single.mjs",
+    "start": "node serve.mjs"
+  },
+  "author": "Alon Gruss",
+  "license": "(MIT AND CC-BY-NC-4.0)",
+  "type": "commonjs",
+  "dependencies": {
+    "dejavu-fonts-ttf": "^2.37.3",
+    "openscad-wasm": "^0.0.4",
+    "three": "^0.170.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.12"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/alongruss/brick-generator.git"
+  },
+  "private": true
+}
